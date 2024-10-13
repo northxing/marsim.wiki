@@ -1,9 +1,10 @@
 # Updates from v1.0.0:
 
 ## Improved documentation
-* Theory behind extended karman filter (EKF)
+* Theory behind Extended Karman Filter (EKF)
 
 ## References folder
+* Added some relevant references
 
 ## Upgraded marsim_gazebo package
 * Updated models
