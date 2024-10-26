@@ -4,4 +4,4 @@ ROS2-Gazebo Marine Simulator (currently under development) aims to be a comprehe
 * v1.1
 
 # Citation
-* Xing, Y. (2024). yhxing/marsim. GitHub. https://github.com/yhxinguis/marsim 
+* Xing, Y. (2024). northxing/marsim. GitHub. https://github.com/northxing/marsim 
